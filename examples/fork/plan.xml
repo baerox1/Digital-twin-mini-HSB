@@ -1,0 +1,21 @@
+<plan>
+  <bklist>
+    <bk id="Start"/>
+    <bk id="A">
+      <fbevent id="a1" byroute="nach_A" action="enter"/>
+      <fbevent id="a2" byroute="nach_A" action="in"/>
+    </bk>
+    <bk id="B">
+      <fbevent id="b1" byroute="nach_B" action="enter"/>
+      <fbevent id="b2" byroute="nach_B" action="in"/>
+    </bk>
+  </bklist>
+  <stlist>
+    <st id="nach_A" bka="Start" bkb="A" bkaside="true" bkbside="false"><swcmd id="W1" cmd="straight"/></st>
+    <st id="nach_B" bka="Start" bkb="B" bkaside="true" bkbside="false"><swcmd id="W1" cmd="turnout"/></st>
+  </stlist>
+  <fblist>
+    <fb id="a1" addr="1"/><fb id="a2" addr="2"/>
+    <fb id="b1" addr="3"/><fb id="b2" addr="4"/>
+  </fblist>
+</plan>

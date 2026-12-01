@@ -1,0 +1,4 @@
+[
+  {"basis":"measured_in_to_in","train":"Demo","route":"nach_A","speed":50,"t_start":0,"t_end":6},
+  {"basis":"measured_in_to_in","train":"Demo","route":"nach_A","speed":50,"t_start":20,"t_end":27}
+]

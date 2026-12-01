@@ -1,0 +1,6 @@
+{"t":0,"xml":"<lc id=\"Demo\" blockid=\"Start\" V=\"50\"/>"}
+{"t":1,"xml":"<sw id=\"W1\" state=\"straight\"/>"}
+{"t":3,"xml":"<bk id=\"A\" locid=\"Demo\" reserved=\"true\"/>"}
+{"t":4,"xml":"<fb id=\"b1\" state=\"true\"/>"}
+{"t":4.3,"xml":"<fb id=\"b1\" state=\"false\"/>"}
+{"t":6,"xml":"<fb addr=\"4\" state=\"true\"/>"}
